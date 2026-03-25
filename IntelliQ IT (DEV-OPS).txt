@@ -1,0 +1,169 @@
+                                                                           IntelliQ IT (DEV-OPS)
+
+================================================================================================================================================
+Gmail : vamsikrishna.intelliq@gmail.com
+password : Vamsi@2001
+
+
+AWS Account :
+
+Account ID  : 219775392062 
+              sashapuvk555@gmail.com
+passsord    : V****@1456
+
+================================================================================================================================================
+create aws account and Install gitbash 
+
+1.Login to your AWS account and search EC2.
+  EC2 is nothing but Elastic
+
+https://www.jenkins.io/download/
+
+GUI-Graphical User Interface
+CUI-Command Line Interface
+
+================================================================================================================================================
+								JenkinsSever 
+================================================================================================================================================
+1.Java
+2.Git
+3.maven
+4.Jenkins
+
+================================================================================================================================================
+								QAServer & ProdServer :
+===============================================================================================================================================
+
+1.tomcat10
+2.tomcat10-admin
+
+================================================================================================================================================
+							Setup of Jenkins for CI-CD
+================================================================================================================================================
+1.Create 3 ubuntu servers on the AWS cloud and named them as JenkinsSever ,QAServer and ProdServer.
+
+2.Connect to the Jenkins server.
+
+3.Update the apt repository
+  sudo apt update
+
+4.Install java 
+  sudo apt install -y openjdk-17-jdk
+
+5.Install git and maven
+sudo apt install -y git maven 
+
+6.Download jenkin.war file 
+wget https://get.jenkins.io/war-stable/2.528.3/jenkins.war
+
+7.To start Jenkins
+  java - jar Jenkins.jar
+
+8.To access Jenkins from browser
+ public_IP_of_jenkinssever:8080
+
+9.Unlock Jenkins by entering the password
+
+10.click on Installsuggested plugins
+
+11.create first admin user 
+
+================================================================================================================================================
+Setup of tomcat on QAServer
+================================================================================================================================================
+
+1.Connect to the server
+
+2.Update the apt repository
+  sudo apt update 
+
+3.Install tomcat10
+  sudo apt install -y tomcat10
+
+4.Insall tomcat10-admin
+  sudo apt install -y tomcat-10-admin
+
+5.To access tomcat from browser
+  public_IP_of_server:8080
+
+================================================================================================================================================
+Setup of tomcat on ProdServer
+================================================================================================================================================
+
+1.Connect to the server
+
+2.Update the apt repository
+  sudo apt update 
+
+3.Install tomcat10
+  sudo apt install -y tomcat10
+
+4.Insall tomcat10-admin
+  sudo apt install -y tomcat-10-admin
+
+5.To access tomcat from browser
+  public_IP_of_server:8080
+
+
+
+
+
+when Jenkins is run what ever steps is doing in the backend what we calledis called as logs
+these logs are available in a location which we called as console Output.
+
+In interview they will ask how do u check Jenkins logs we check it by going into the console output 
+
+================================================================================================================================================
+ 								Maven Life Cycle
+================================================================================================================================================
+If interview ask maven stage we should say the same order only.we should not change the order.
+
+1.prepare-resources
+
+2.Validate 
+
+3.compile
+
+4.test
+
+5.package
+
+6.install
+
+7.deploy
+
+================================================================================================================================================
+
+==============================================================================================================================================
+
+1 To create a new file or open an existing file
+vim filename
+
+2 To add some content to the file or to edit the file we go into insert mode
+i
+
+3 To save the file and come out of the file
+Esc :wq Enter
+
+4 To come out of the file without saving
+Esc :q! Enter
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
